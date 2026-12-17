@@ -6,3 +6,9 @@ allowBuilds:
 # writes the lockfile as two YAML documents, which SonarCloud's dependency
 # analysis (and other YAML tooling) cannot parse.
 pmOnFail: ignore
+
+# Security fix for the transitive semver 6 (Dependabot alert, < 6.3.2), within
+# the major version the parents (@babel/helper-compilation-targets,
+# node-exports-info) ask for.
+overrides:
+  "semver@>=6.0.0 <6.3.2": ^6.3.2
