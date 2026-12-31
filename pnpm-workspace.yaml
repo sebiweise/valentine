@@ -11,4 +11,5 @@ pmOnFail: ignore
 # the major version the parents (@babel/helper-compilation-targets,
 # node-exports-info) ask for.
 overrides:
+  "js-yaml@>=4.0.0 <4.3.3": ^4.3.3
   "semver@>=6.0.0 <6.3.2": ^6.3.2
